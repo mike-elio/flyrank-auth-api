@@ -1,0 +1,8 @@
+.env
+.env.*
+node_modules/
+*.log
+coverage/
+with-frontend/
+kljfdglk.js
+python.py
